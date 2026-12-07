@@ -386,6 +386,62 @@ body.site {
   }
 }
 
+/* ── Availability ───────────────────────────────────────────── */
+
+/* One line between hairlines, set in the display serif so it carries weight
+   without shouting. The two links sit on their own line beneath it, in the
+   same accent the body's prose links use. */
+.availability {
+  margin-top: calc(var(--b) * 6);
+  padding-top: calc(var(--b) * 2.5);
+  padding-bottom: calc(var(--b) * 2.5);
+  border-top: 1px solid var(--rule-2);
+  border-bottom: 1px solid var(--rule-2);
+}
+
+.availability-text {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(1.4rem, 2.2vw, 1.75rem);
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+.availability-links {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  letter-spacing: 0;
+  white-space: nowrap;
+  display: block;
+  width: fit-content;
+  margin-top: calc(var(--b) * 1.25);
+}
+
+/* On wide screens the sentence would otherwise leave "engineering." alone on
+   the second line, so break it after "Rails," instead. Narrow screens wrap
+   naturally and ignore this. */
+.availability-break {
+  display: none;
+}
+@media (min-width: 62rem) {
+  .availability-break {
+    display: inline;
+  }
+}
+
+.availability-sep {
+  color: var(--faint);
+  padding: 0 0.35em;
+}
+
+/* The body copy that follows no longer needs the full hero gap, since the
+   availability line and its hairlines already separate the two. */
+.availability + .hero-body {
+  margin-top: calc(var(--b) * 5);
+}
+
 /* ── Sections ───────────────────────────────────────────────── */
 
 .section {
