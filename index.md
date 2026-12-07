@@ -29,12 +29,12 @@ summary: Ryan Heneise, principal software engineer. I help small businesses get 
   {%- endcomment -%}
   <aside class="availability" aria-label="Availability">
     <p class="availability-text">
-      I'm open to contract and full-time engagements in AI automation, Ruby on Rails, and full-stack engineering.
-    <span class="availability-links">
-      <a class="link" href="https://github.com/ryenski">GitHub</a>
-      <span class="availability-sep" aria-hidden="true">·</span>
-      <a class="link" href="mailto:ryan@heneise.com">Get in touch</a>
-    </span>
+      I'm open to contract and full-time engagements in AI automation, Ruby on Rails, <br class="availability-break">and full&#8209;stack engineering.
+      <span class="availability-links">
+        <a class="link" href="https://github.com/ryenski">GitHub</a>
+        <span class="availability-sep" aria-hidden="true">·</span>
+        <a class="link" href="mailto:ryan@heneise.com">Get in touch</a>
+      </span>
     </p>
   </aside>
 

@@ -389,8 +389,8 @@ body.site {
 /* ── Availability ───────────────────────────────────────────── */
 
 /* One line between hairlines, set in the display serif so it carries weight
-   without shouting. The two links follow the sentence inline, in the same
-   accent the body's prose links use. */
+   without shouting. The two links sit on their own line beneath it, in the
+   same accent the body's prose links use. */
 .availability {
   margin-top: calc(var(--b) * 6);
   padding-top: calc(var(--b) * 2.5);
@@ -414,8 +414,21 @@ body.site {
   font-size: 15px;
   letter-spacing: 0;
   white-space: nowrap;
-  display: inline-block;
-  margin-left: 0.75em;
+  display: block;
+  width: fit-content;
+  margin-top: calc(var(--b) * 1.25);
+}
+
+/* On wide screens the sentence would otherwise leave "engineering." alone on
+   the second line, so break it after "Rails," instead. Narrow screens wrap
+   naturally and ignore this. */
+.availability-break {
+  display: none;
+}
+@media (min-width: 62rem) {
+  .availability-break {
+    display: inline;
+  }
 }
 
 .availability-sep {
