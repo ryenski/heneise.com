@@ -22,6 +22,22 @@ summary: Ryan Heneise, principal software engineer. I help small businesses get 
     >
   </div>
 
+  {%- comment -%}
+    Availability line. Sits right under the hero's opening block so it is the
+    first thing after the name and lede, framed by the same 1px hairlines the
+    sections use. Links go to the GitHub profile and the site's own email.
+  {%- endcomment -%}
+  <aside class="availability" aria-label="Availability">
+    <p class="availability-text">
+      I'm open to contract and full-time engagements in AI automation, Ruby on Rails, and full-stack engineering.
+    <span class="availability-links">
+      <a class="link" href="https://github.com/ryenski">GitHub</a>
+      <span class="availability-sep" aria-hidden="true">·</span>
+      <a class="link" href="mailto:ryan@heneise.com">Get in touch</a>
+    </span>
+    </p>
+  </aside>
+
   <div class="hero-body">
     <div class="prose">
       <p>I have spent two decades building web applications end to end: shaping the product, drawing the schema, writing the CSS, carrying the pager. I fell for Ruby on Rails the year it arrived and never really left, and the 37signals way of working came along with it.</p>
