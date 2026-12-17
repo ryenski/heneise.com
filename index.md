@@ -78,6 +78,12 @@ summary: Ryan Heneise, principal software engineer. I help small businesses get 
     </article>
 
     <article class="work">
+      <h3>Lead Radish</h3>
+      <p class="role meta">Phone answering for local businesses</p>
+      <p class="desc prose">A phone answering and lead follow-up service for East Texas local service businesses and independent agents. It answers calls, texts back missed callers, and captures lead details so owners don't miss leads while they're working. <a href="https://leadradish.com">leadradish.com</a></p>
+    </article>
+
+    <article class="work">
       <h3>Diurnum</h3>
       <p class="role meta">Founder · Rails</p>
       <p class="desc prose">An open-source, local-first alternative to QuickBooks, built for people who keep their own books and would rather not rent their ledger by the month. <a href="https://diurnum.app">diurnum.app</a></p>
