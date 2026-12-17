@@ -52,7 +52,6 @@ summary: Ryan Heneise, principal software engineer. I help small businesses get 
     <p class="section-note">Product work, platform work, and a fair amount of unglamorous accounting logic.</p>
   </div>
   <ul class="clients">
-    <li><span class="name">Unwaste My Time</span><span class="yrs meta">Since 2026</span></li>
     <li><span class="name">Gierd</span><span class="yrs meta">2024-26</span></li>
     <li><span class="name">Booster Stage</span><span class="yrs meta">2004-19</span></li>
     <li><span class="name">MemberDrive</span><span class="yrs meta">Since 2022</span></li>
