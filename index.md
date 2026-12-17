@@ -52,7 +52,6 @@ summary: Ryan Heneise, principal software engineer. I help small businesses get 
     <p class="section-note">Product work, platform work, and a fair amount of unglamorous accounting logic.</p>
   </div>
   <ul class="clients">
-    <li><span class="name">Unwaste My Time</span><span class="yrs meta">Since 2026</span></li>
     <li><span class="name">Gierd</span><span class="yrs meta">2024-26</span></li>
     <li><span class="name">Booster Stage</span><span class="yrs meta">2004-19</span></li>
     <li><span class="name">MemberDrive</span><span class="yrs meta">Since 2022</span></li>
@@ -75,6 +74,12 @@ summary: Ryan Heneise, principal software engineer. I help small businesses get 
       <h3>Unwaste My Time</h3>
       <p class="role meta">AI Concierge for Business Owners</p>
       <p class="desc prose">Helping small business owners get more time back, make more money, and have happer customers using AI automation tools. <a href="https://unwastemytime.com">unwastemytime.com</a></p>
+    </article>
+
+    <article class="work">
+      <h3>Lead Radish</h3>
+      <p class="role meta">Phone answering for local businesses</p>
+      <p class="desc prose">A phone answering and lead follow-up service for East Texas local service businesses and independent agents. It answers calls, texts back missed callers, and captures lead details so owners don't miss leads while they're working. <a href="https://leadradish.com">leadradish.com</a></p>
     </article>
 
     <article class="work">
